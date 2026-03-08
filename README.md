@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/25825220/README.md)
 # PG Life - Paying Guest House Management System (MERN Stack)
 
 A modern, full-stack management system for Paying Guest House and Restaurant (PGHR) operations, built using the MERN stack (MongoDB, Express, React, Node.js).
